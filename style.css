@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f0c;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #00c853;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+/* MAIN LAYOUT */
+.tickets {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+/* TICKET CARD */
+.ticket {
+    background: #121a14;
+    border-left: 5px solid #00c853;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 200, 83, 0.2);
+}
+
+.ticket h3 {
+    margin: 0 0 10px 0;
+}
+
+/* BUTTONS */
+button {
+    background: #00c853;
+    border: none;
+    padding: 10px 15px;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #00e676;
+}
+
+/* DELETE BUTTON */
+button[style*="red"] {
+    background: red !important;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0a0f0b;
+    margin-top: 20px;
+}.navbar {
+    background: #0f1a12;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #00c853;
+}
+
+.navbar h2 {
+    margin: 0;
+    color: #00c853;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #00c853;
+}

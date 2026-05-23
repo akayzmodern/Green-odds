@@ -1,0 +1,15 @@
+<script>
+function login() {
+    let pass = document.getElementById("password").value;
+
+    if (pass === "green123") {
+        localStorage.setItem("adminAccess", "true");
+        window.location.href = "admin.html";
+    } else {
+        alert("Wrong password ❌");
+function logout(){
+    localStorage.removeItem("adminAccess");
+    window.location.href = "login.html";
+}
+}
+</script>

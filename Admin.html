@@ -1,0 +1,48 @@
+<script>
+let access = localStorage.getItem("adminAccess");
+
+if (access !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+let access = localStorage.getItem("adminAccess");
+
+if (access !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+    <meta charset="UTF-8">
+    <title>Green Odds Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ADMIN PANEL</h1>
+    <button onclick="logout()" style="float:right; margin-top:-40px;">
+    Logout
+</button>
+</header>
+
+<section class="tickets">
+
+    <h2>Create New Ticket</h2>
+
+    <input type="text" id="title" placeholder="Ticket Title"><br><br> vip odd 2
+    <input type="text" id="details" placeholder="Ticket Details"><br><br> asenal win
+
+    <button onclick="addTicket()">Add Ticket</button>
+
+    <h2>Preview Tickets</h2>
+    <div id="ticketList"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
